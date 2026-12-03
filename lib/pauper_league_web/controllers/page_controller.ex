@@ -6,7 +6,7 @@ defmodule PauperLeagueWeb.PageController do
   @qualifier_list [
     %{
       store: "The Game Lodge",
-      url: nil,
+      url: "https://topdeck.gg/event/pauper-regional-qualifier",
       date: ~D[2026-10-24]
     },
     %{
@@ -14,8 +14,16 @@ defmodule PauperLeagueWeb.PageController do
       url: "https://topdeck.gg/event/pauper-open-qualifier",
       date: ~D[2026-11-21]
     },
-    %{store: "Infinity", url: nil, date: ~D[2026-12-05]},
-    %{store: "Middle Tennessee Gaming", url: nil, date: ~D[2026-12-12]}
+    %{
+      store: "Infinity",
+      url: "https://topdeck.gg/event/nashville-regional-pauper-league-qualifier",
+      date: ~D[2026-12-05]
+    },
+    %{
+      store: "Middle Tennessee Gaming",
+      url: "https://topdeck.gg/event/nashville-regional-pauper-league-qualifier-2",
+      date: ~D[2026-12-12]
+    }
   ]
 
   @store_list [
@@ -28,7 +36,7 @@ defmodule PauperLeagueWeb.PageController do
     },
     %{
       store: "The Game Lodge",
-      league_night: %{day: "Tuesdays", time: "6:00 PM"},
+      league_night: %{day: "Tuesdays", time: "6:30pm"},
       address: %{line_1: "1123 N Castle Heights Ave", line_2: "Lebanon, TN 37087"},
       logo: "images/game-lodge-logo.jpg",
       url: "https://thegamelodge.store"
@@ -43,7 +51,7 @@ defmodule PauperLeagueWeb.PageController do
     %{
       store: "Middle TN Gaming",
       league_night: %{day: "Thursdays", time: "7:00 PM"},
-      address: %{line_1: "7648 Hwy 70 S #20", line_2: "Nashville, TN 37221"},
+      address: %{line_1: "7103 Hwy 70 S", line_2: "Nashville, TN 37221"},
       logo: "images/mid-tn-gaming-logo.png",
       url: "https://middletennesseegaming.com"
     }
