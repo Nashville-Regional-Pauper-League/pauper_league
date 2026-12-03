@@ -137,8 +137,8 @@ defmodule PauperLeague.EventlinkApi do
           endDate: end_time,
           searchText: "",
           # Pauper format id - not filtering here for now
-          # formatIds: ["7uyjldU9xB1IhLH6SY6UFf"],
-          formatIds: [],
+          formatIds: ["7uyjldU9xB1IhLH6SY6UFf"],
+          # formatIds: [],
           rulesEnforcementLevels: [],
           pairingTypes: [],
           twoHeadedGiant: nil,
